@@ -7,7 +7,7 @@
 
 BETON is a Claude Code plugin that runs lint, type checks and affected tests after `Write`, `Edit` and `MultiEdit`. It sends failures back to Claude so the next change can address them. A separate guard rejects common shortcuts, such as `# noqa`, `@ts-ignore` and skipped tests, before the tool runs.
 
-The post-edit hook does not undo a write or prevent that write from happening. For Python edits, BETON also follows local imports. For example, editing `pricing.py` can run `test_checkout.py` even though the names differ. Missing tools are skipped. BETON is a feedback loop, not a security sandbox or proof that a change is correct.
+The post-edit hook does not undo a write or prevent that write from happening. For Python edits, BETON also follows local imports. For example, editing `pricing.py` can run `test_checkout.py` even though the names differ. Checks whose tool is not installed are skipped. BETON is a feedback loop, not a security sandbox or proof that a change is correct.
 
 The plugin targets Claude Code. Its top-level `bin/` executables prevent
 installation in Claude chat and Cowork. See [plugin support by app](https://claude.com/docs/plugins/platform-support).

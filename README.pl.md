@@ -5,9 +5,9 @@
 
 [English](README.md)
 
-BETON to plugin do Claude Code. Po `Write`, `Edit` i `MultiEdit` uruchamia lint, kontrolę typów i powiązane testy. Zwraca błędy do Claude, aby kolejna zmiana mogła je naprawić. Osobna kontrola odrzuca skróty, takie jak `# noqa`, `@ts-ignore` i pomijanie testów, przed wykonaniem narzędzia.
+BETON to plugin do Claude Code. Po zapisie przez `Write`, `Edit` i `MultiEdit` uruchamia lint, kontrolę typów i powiązane testy. Zwraca błędy do Claude, aby kolejna zmiana mogła je naprawić. Osobna kontrola odrzuca skróty, takie jak `# noqa`, `@ts-ignore` i pomijanie testów, przed wykonaniem narzędzia.
 
-Kontrola po edycji nie cofa zapisu ani mu nie zapobiega. W Pythonie BETON sprawdza też lokalne importy. Na przykład zmiana w `pricing.py` może uruchomić `test_checkout.py`, mimo że pliki mają różne nazwy. Pomija brakujące narzędzia. BETON przekazuje wyniki kontroli, ale nie jest izolacją bezpieczeństwa ani dowodem poprawności zmiany.
+Kontrola po edycji nie cofa zapisu ani mu nie zapobiega. W Pythonie BETON sprawdza też lokalne importy. Na przykład zmiana w `pricing.py` może uruchomić `test_checkout.py`, mimo że pliki mają różne nazwy. Pomija kontrole, do których nie ma zainstalowanego narzędzia. BETON przekazuje wyniki kontroli, ale nie jest izolacją bezpieczeństwa ani dowodem poprawności zmiany.
 
 Plugin jest przeznaczony dla Claude Code. Pliki wykonywalne w głównym katalogu
 `bin/` wykluczają instalację w czacie Claude i Cowork. Zobacz
