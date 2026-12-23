@@ -38,7 +38,8 @@ For the latter, verify its checksum, extract it and run
 ## Registry installation after publication
 
 These commands require `beton-checks` to be published on the chosen registry.
-An archive on GitHub does not mean a registry has accepted the package.
+An archive on GitHub does not mean a registry has accepted the package. On
+2026-12-23 none of the three had it.
 
 ```sh
 pip install beton-checks

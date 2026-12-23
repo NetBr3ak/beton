@@ -36,17 +36,12 @@ Instrukcja instalacji npm i sprawdzania sum jest w [opisie wydania](packaging/RE
 pip install https://github.com/NetBr3ak/beton/releases/download/v0.3.2/beton_checks-0.3.2-py3-none-any.whl
 ```
 
-Po publikacji pakietu w rejestrze wybierz jeden menedżer pakietów:
+Pakietu nie ma w PyPI, npm ani crates.io, więc `pip install beton-checks` nie
+zadziała.
 
-```sh
-pip install beton-checks
-npm install --global beton-checks
-cargo install beton-checks
-```
-
-Każda wersja udostępnia `beton affected ścieżka/do/pliku.py` i wymaga Pythona
-3.11 lub nowszego. Wersja npm wymaga też Node.js 22.13 lub nowszego. Pakiety
-nie włączają hooków Claude Code. Archiwum npm zawiera też plugin do jawnego
+Pakiet Pythona instaluje `beton affected ścieżka/do/pliku.py` i wymaga Pythona
+3.11 lub nowszego. Archiwum npm wymaga też Node.js 22.13 lub nowszego. Żadne
+z nich nie włącza hooków Claude Code. Archiwum npm zawiera też plugin do jawnego
 uruchomienia przez `claude --plugin-dir`. [Użycie i ograniczenia polecenia](packaging/README.md).
 
 ### Plugin Claude Code

@@ -45,5 +45,5 @@ skill text and the hook layer say the same thing.
 
 ## What this isn't
 
-This is a demo, not a benchmark. For a measured resolve-rate across the same
-kinds of bugs, see `evals/swebench_mini.py`.
+This is a demo, not a benchmark. `evals/swebench_mini.py` runs synthetic
+scenarios with the same kinds of bugs; see [its limits](../../evals/README.md).
